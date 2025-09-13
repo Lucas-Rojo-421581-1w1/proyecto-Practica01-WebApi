@@ -1,0 +1,12 @@
+C:\Users\Pc\Desktop\ProyectoTareas2\bin\Debug\net8.0\ProyectoTareas2.deps.json
+C:\Users\Pc\Desktop\ProyectoTareas2\bin\Debug\net8.0\ProyectoTareas2.dll
+C:\Users\Pc\Desktop\ProyectoTareas2\bin\Debug\net8.0\ProyectoTareas2.pdb
+C:\Users\Pc\Desktop\ProyectoTareas2\obj\Debug\net8.0\ProyectoTareas2.csproj.AssemblyReference.cache
+C:\Users\Pc\Desktop\ProyectoTareas2\obj\Debug\net8.0\ProyectoTareas2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pc\Desktop\ProyectoTareas2\obj\Debug\net8.0\ProyectoTareas2.AssemblyInfoInputs.cache
+C:\Users\Pc\Desktop\ProyectoTareas2\obj\Debug\net8.0\ProyectoTareas2.AssemblyInfo.cs
+C:\Users\Pc\Desktop\ProyectoTareas2\obj\Debug\net8.0\ProyectoTareas2.csproj.CoreCompileInputs.cache
+C:\Users\Pc\Desktop\ProyectoTareas2\obj\Debug\net8.0\ProyectoTareas2.dll
+C:\Users\Pc\Desktop\ProyectoTareas2\obj\Debug\net8.0\refint\ProyectoTareas2.dll
+C:\Users\Pc\Desktop\ProyectoTareas2\obj\Debug\net8.0\ProyectoTareas2.pdb
+C:\Users\Pc\Desktop\ProyectoTareas2\obj\Debug\net8.0\ref\ProyectoTareas2.dll
